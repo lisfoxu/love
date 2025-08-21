@@ -6,14 +6,19 @@ body, html{
 	margin: 0;
 	padding: 0;
 }
+#fon{
+	height: 100%;
+	width: 100%;
+	background: url("fon.jpg");
+}
 #can{
-    border: 1px solid black;
 	height: 500px;
 	width: 500px;
 	position: absolute;
 	margin: -250px 0 0 -250px; 
 	left: 50%;
 	top: 50%;
+	background: transparent;
 }
 #but{
 	position: absolute;
@@ -39,7 +44,7 @@ body, html{
 	width: 150px;
 	height: 100px;
 	margin: -75px; 0 0 -50px;
-	background-color: #6c4675;
+	background: rgba(160,46,75,0.4);
 }
 #set{
 	text-align: center; 
@@ -54,7 +59,7 @@ body, html{
 	width: 150px;
 	height: 100px;
 	margin: -75px; 0 0 -50px;
-	background-color: #465945;
+	background: rgba(46,59,45,0.4);
 }
 #tes{
 	text-align: center; 
@@ -65,13 +70,15 @@ body, html{
 </style>
 </head>
 <body>
-<canvas id = "can" ></canvas>
-<button onclick = inter() id = "but">click</button>
-<div id = "modal" style = "display:none;">
-	<p id = "set">Я тебя люблю</p>
-</div>
-<div id = "okno" style = "display:none;">
-	<p id = "tes">Ты самая лучшая</p>
+<div id = "fon">
+	<canvas id = "can" ></canvas>
+	<button onclick = inter() id = "but">нажми</button>
+	<div id = "modal" style = "display:none;">
+		<p id = "set">Я тебя люблю</p>
+	</div>
+	<div id = "okno" style = "display:none;">
+		<p id = "tes">Ты самая лучшая</p>
+	</div>
 </div>
 <script>
 	var i = 0;
@@ -81,7 +88,6 @@ body, html{
 	ctx = can.getContext('2d');
 	can.height = 500;
 	can.width  = 500;
-	can.style.background = "rgb(200,200,200)";
 	ctx.strokeStyle = "rgb(255,0,0)";
 	ctx.fillStyle = "rgb(255,0,0)";
 	function inter(){
